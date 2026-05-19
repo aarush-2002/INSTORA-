@@ -1,0 +1,6 @@
+{
+  "name": "Instora",
+  "description": "Next-generation 10-minute quick-commerce grocery delivery with AI-led discovery.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
